@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Privacy Policy — Simple BMI Calculator</title>
+  <style>
+    :root{
+      --bg:#f7fafc;
+      --card:#ffffff;
+      --accent:#0f172a;
+      --muted:#6b7280;
+      --shadow: 0 6px 18px rgba(15,23,42,0.06);
+      --radius:14px;
+      --maxw:900px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    html,body{height:100%;}
+    body{
+      margin:0;
+      background:linear-gradient(180deg, #eef2ff 0%, var(--bg) 100%);
+      color:var(--accent);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:28px;
+    }
+    .container{
+      width:100%;
+      max-width:var(--maxw);
+      background:var(--card);
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      padding:28px;
+      box-sizing:border-box;
+    }
+    header{
+      display:flex;
+      gap:16px;
+      align-items:center;
+      margin-bottom:12px;
+    }
+    .logo{
+      width:56px;
+      height:56px;
+      border-radius:12px;
+      background:linear-gradient(135deg,#6366f1,#06b6d4);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:white;
+      font-weight:700;
+      font-size:18px;
+      flex-shrink:0;
+    }
+    h1{
+      margin:0;
+      font-size:20px;
+      line-height:1.06;
+    }
+    p.lead{
+      margin:8px 0 20px 0;
+      color:var(--muted);
+      font-size:14px;
+    }
+    section{margin:18px 0;}
+    h2{
+      margin:0 0 8px 0;
+      font-size:16px;
+    }
+    p, ul{color:#14213d; font-size:14px; line-height:1.6;}
+    ul{padding-left:20px;}
+    .muted{color:var(--muted); font-size:13px;}
+    footer{
+      margin-top:20px;
+      border-top:1px solid #eef2f6;
+      padding-top:14px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:12px;
+      flex-wrap:wrap;
+    }
+    a.contact{
+      color:inherit;
+      text-decoration:underline;
+    }
+    @media (max-width:600px){
+      .container{padding:18px;}
+      .logo{width:46px;height:46px;font-size:16px;border-radius:10px;}
+    }
+  </style>
+</head>
+<body>
+  <div class="container" role="main" aria-labelledby="policyTitle">
+    <header>
+      <div class="logo" aria-hidden="true">BMI</div>
+      <div>
+        <h1 id="policyTitle">Privacy Policy — Simple BMI Calculator</h1>
+        <p class="lead">Effective date: <strong>September 14, 2025</strong> · Version 1.0</p>
+      </div>
+    </header>
+
+    <section>
+      <h2>1. Quick summary</h2>
+      <p>Short version: this BMI calculator app <strong>does not collect, transmit, or store any personal data</strong>. The app performs calculations locally on your device only.</p>
+    </section>
+
+    <section>
+      <h2>2. What we do NOT collect</h2>
+      <p>We do not collect or process any of the following:</p>
+      <ul>
+        <li>Names, email addresses, phone numbers, or other contact details;</li>
+        <li>Precise location or device identifiers;</li>
+        <li>Health records or medical histories beyond the height and weight values you input into the calculator on your device for the sole purpose of calculating BMI;</li>
+        <li>Any data in a way that would identify you personally.</li>
+      </ul>
+      <p class="muted">All BMI calculations are performed locally in your browser or on your device — nothing is uploaded to our servers.</p>
+    </section>
+
+    <section>
+      <h2>3. Local computation & optional local storage</h2>
+      <p>The app computes BMI using the height and weight values you enter directly in your browser or device. Those inputs are used only for the immediate calculation and are not sent to any external server.</p>
+      <p>If the app offers an optional "save on device" feature (e.g., using localStorage or a preferences file), any saved values remain on your device and are not transmitted or read by us.</p>
+    </section>
+
+    <section>
+      <h2>4. Analytics, third-party services, and advertising</h2>
+      <p>This app <strong>does not use</strong> analytics tracking (such as Google Analytics), advertising SDKs, crash-reporting services, or other third-party trackers. If you integrate such services later, this policy will be updated and you will be notified of material changes.</p>
+    </section>
+
+    <section>
+      <h2>5. Cookies</h2>
+      <p>We do not place cookies or similar tracking technologies on your device for the purpose of identifying or profiling you. If the app is embedded inside a website that uses cookies, those cookies are controlled by the website owner, not by this BMI calculator.</p>
+    </section>
+
+    <section>
+      <h2>6. Children</h2>
+      <p>This app is not directed to children under 13. Because the app does not collect personal information, we do not knowingly collect personal information from children. If you are a parent or guardian and believe your child provided information in a way that created a data record, please contact us (see below).</p>
+    </section>
+
+    <section>
+      <h2>7. Changes to this policy</h2>
+      <p>We may update this policy occasionally. If we introduce any data collection practices in the future, we will prominently disclose those changes and update the Effective Date above.</p>
+    </section>
+
+    <section>
+      <h2>8. Contact</h2>
+      <p>If you have questions about this policy or wish to request information, please contact:</p>
+      <ul>
+        <li><strong>Developer:</strong> Saad Ashraf</li>
+        <li><strong>Email:</strong> <a class="contact" href="mailto:saadashraf0087@gmail.com">saadashraf0087@gmail.com</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>9. Legal disclaimer</h2>
+      <p class="muted">This document is a clear, plain-language privacy summary for a minimal BMI calculator app that performs all computations on-device and does not transmit user inputs. It is provided for convenience and general guidance only and does not constitute legal advice. For legal compliance tailored to your jurisdiction (for example GDPR, CCPA or other local privacy laws), consult a qualified attorney.</p>
+    </section>
+
+    <footer>
+      <div class="muted">Simple BMI Calculator — Privacy Policy</div>
+      <div class="muted">Developer: Saad Ashraf</div>
+    </footer>
+  </div>
+</body>
+</html>
